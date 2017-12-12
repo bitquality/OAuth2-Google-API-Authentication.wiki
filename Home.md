@@ -27,4 +27,9 @@ e.g.
       `"client_secret”:”5gfgdf4tfdgsdgf4hhhxvbv”, `
 
 
-2.  
+2.  User will be prompted with a login page. User will enter username and password to authorize access to the given scope and returns a code.
+
+
+3. Send this code to the server and read accessToken and refreshToken.
+
+

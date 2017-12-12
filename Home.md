@@ -32,4 +32,4 @@ e.g.
 
 3. Send this code to the server and read accessToken and refreshToken.
 
-
+4. Access Token is returned valid for approx an hour and then refresh the token later.

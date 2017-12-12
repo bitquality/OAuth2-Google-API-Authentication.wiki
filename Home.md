@@ -15,10 +15,15 @@ e.g.
 `https://www.googleapis.com/auth/spreadsheets.readonly`
 
  `"client_id”:”abc123adfbadfmnb.apps.googleusercontent.com",`
+
       `"project_id":"project-11234”,`
+
       `"auth_uri":"https://accounts.google.com/o/oauth2/auth",`
+
       `"token_uri":"https://accounts.google.com/o/oauth2/token",`
+
       `"auth_provider_x509_cert_url":"https://www.googleapis.com/oauth2/v1/certs",`
+
       `"client_secret”:”5gfgdf4tfdgsdgf4hhhxvbv”, `
 
 
